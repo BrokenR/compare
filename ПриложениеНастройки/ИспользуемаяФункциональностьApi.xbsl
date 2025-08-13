@@ -1,0 +1,1028 @@
+импорт АдаптацияПерсонала
+импорт Анкетирование
+импорт ВебApi
+импорт Обсуждения
+импорт Зарплата
+импорт ОбщегоНазначения
+импорт Отсутствия
+импорт Отпуск
+импорт Справки
+импорт ВладельцыКабинетов
+импорт Криптография
+импорт Документы
+импорт Компания
+импорт ЛичныеКабинетыПользователей
+импорт ПодборПерсонала
+импорт Тестирование
+импорт ОценкаПерсонала
+импорт ГрафикОтпусков
+
+@ВПодсистеме
+структура ДанныеJson
+    пер salaryInfo: Булево?
+    пер taxDeductionApplication: Булево?
+    пер absenceInfo: Булево?
+    пер late: Булево?
+    пер illness: Булево?
+    пер vacation: Булево?
+    пер studyLeave: Булево?
+    пер unpaidLeave: Булево?
+    пер maternityLeave: Булево?
+    пер parentalLeave: Булево?
+    пер timeOff: Булево?
+    пер businessTrip: Булево?
+    пер personalReason: Булево?
+    пер invalidChildCare: Булево?
+    пер vacationInfo: Булево?
+    пер vacationScheduleInfo: Булево?
+    пер form2NDFLRequest: Булево?
+    пер certificateFromEmployerRequest: Булево?
+    пер employeeAddress: Булево?
+    пер personalContactInfo: Булево?
+    пер personalInformationChangeRequest: Булево?
+    пер leaveEncashmentRequest: Булево?
+    пер fileForPrinterOutput: Булево?
+    пер documentScan: Булево?
+    пер fileWithElectronicSignature: Булево?
+    пер paperForm: Булево?
+    пер sendCopyToEMail: Булево?
+    пер voluntaryInsuranceContributions: Булево?
+    пер calculationMethodPercentage: Булево?
+    пер calculationMethodFixedAmount: Булево?
+    пер calculationMethodPercentageUpToAmount: Булево?
+    пер positionRequestInApplication: Булево?
+    пер positionRequestsInApplication: Булево?
+    пер correspondence: Булево?
+    пер extendedInformationChangeRequest: Булево?
+    пер personnelEdm: Булево?
+    пер joinToPersonnelEdmPaper: Булево? 
+    пер joinToPersonnelEdmElectronicSignature: Булево?
+    пер workgroups: Булево?
+    пер extendedApprovalRoles: Булево?  
+    пер companyInfo: Булево?
+    пер certificatesInfo: Булево?
+    пер documentsToBeSignedInfo: Булево?
+    пер photoChangeAvaliable: Булево?  
+;
+
+@ВПодсистеме
+структура ДанныеJson_V1_0
+    пер salaryInfo: Булево?
+    пер taxDeductionApplication: Булево?
+    пер absenceInfo: Булево?
+    пер late: Булево?
+    пер illness: Булево?
+    пер vacation: Булево?
+    пер studyLeave: Булево?
+    пер unpaidLeave: Булево?
+    пер maternityLeave: Булево?
+    пер parentalLeave: Булево?
+    пер timeOff: Булево?
+    пер businessTrip: Булево?
+    пер personalReason: Булево?
+    пер invalidChildCare: Булево?
+    пер vacationInfo: Булево?
+    пер vacationScheduleInfo: Булево?
+    пер form2NDFLRequest: Булево?
+    пер certificateAboutVacationBalanceRequest: Булево?
+    пер certificateFromEmployerRequest: Булево?
+    пер employeeAddress: Булево?
+    пер personalContactInfo: Булево?
+    пер personalInformationChangeRequest: Булево?
+    пер leaveEncashmentRequest: Булево?
+    пер fileForPrinterOutput: Булево?
+    пер documentScan: Булево?
+    пер fileWithElectronicSignature: Булево?
+    пер paperForm: Булево?
+    пер sendCopyToEMail: Булево?
+    пер voluntaryInsuranceContributions: Булево?
+    пер calculationMethodPercentage: Булево?
+    пер calculationMethodFixedAmount: Булево?
+    пер calculationMethodPercentageUpToAmount: Булево?
+    пер positionRequestInApplication: Булево?
+    пер positionRequestsInApplication: Булево?
+    пер correspondence: Булево?
+    пер extendedInformationChangeRequest: Булево?
+    пер personnelEdm: Булево?
+    пер joinToPersonnelEdmPaper: Булево? 
+    пер joinToPersonnelEdmElectronicSignature: Булево?
+    пер workgroups: Булево?
+    пер extendedApprovalRoles: Булево?  
+    пер companyInfo: Булево?
+    пер certificatesInfo: Булево?
+    пер documentsToBeSignedInfo: Булево?  
+    пер oneТimeAdditionalVacationPayment: Булево?
+    пер vacationMaterialAid: Булево?  
+;
+
+@ВПодсистеме
+структура ДанныеJson_V2_0
+    пер salaryInfo: Булево?
+    пер taxDeductionApplication: Булево?
+    пер absenceInfo: Булево?
+    пер late: Булево?
+    пер illness: Булево?
+    пер vacation: Булево?
+    пер studyLeave: Булево?
+    пер unpaidLeave: Булево?
+    пер maternityLeave: Булево?
+    пер parentalLeave: Булево?
+    пер timeOff: Булево?
+    пер businessTrip: Булево?
+    пер personalReason: Булево?
+    пер invalidChildCare: Булево?
+    пер vacationInfo: Булево?
+    пер vacationScheduleInfo: Булево?
+    пер form2NDFLRequest: Булево?
+    пер certificateAboutVacationBalanceRequest: Булево?
+    пер certificateFromEmployerRequest: Булево?
+    пер employeeAddress: Булево?
+    пер personalContactInfo: Булево?
+    пер personalInformationChangeRequest: Булево?
+    пер leaveEncashmentRequest: Булево?
+    пер fileForPrinterOutput: Булево?
+    пер documentScan: Булево?
+    пер fileWithElectronicSignature: Булево?
+    пер paperForm: Булево?
+    пер sendCopyToEMail: Булево?
+    пер voluntaryInsuranceContributions: Булево?
+    пер calculationMethodPercentage: Булево?
+    пер calculationMethodFixedAmount: Булево?
+    пер calculationMethodPercentageUpToAmount: Булево?
+    пер positionRequestInApplication: Булево?
+    пер positionRequestsInApplication: Булево?
+    пер correspondence: Булево?
+    пер extendedInformationChangeRequest: Булево?
+    пер personnelEdm: Булево?
+    пер joinToPersonnelEdmPaper: Булево? 
+    пер joinToPersonnelEdmElectronicSignature: Булево?
+    пер workgroups: Булево?
+    пер extendedApprovalRoles: Булево?  
+    пер companyInfo: Булево?
+    пер certificatesInfo: Булево?
+    пер documentsToBeSignedInfo: Булево?  
+    пер oneТimeAdditionalVacationPayment: Булево?
+    пер vacationMaterialAid: Булево?
+    пер recruitment: Булево?
+    пер showcaseOfVacancies: Булево?
+    пер staffAdaptation: Булево?
+    пер surveys: Булево?
+    пер testing: Булево?
+    пер assessment: Булево?
+    пер vacationSchedulesCollecting: Булево?
+    пер HrIntegration: Булево?
+    пер photoChangeAvaliable: Булево?
+    пер refusalToSign: Булево?
+;
+
+@ВПодсистеме
+структура ДанныеJson_V2_3
+    пер salaryInfo: Булево?
+    пер taxDeductionApplication: Булево?
+    пер absenceInfo: Булево?
+    пер late: Булево?
+    пер illness: Булево?
+    пер vacation: Булево?
+    пер studyLeave: Булево?
+    пер unpaidLeave: Булево?
+    пер maternityLeave: Булево?
+    пер parentalLeave: Булево?
+    пер timeOff: Булево?
+    пер businessTrip: Булево?
+    пер personalReason: Булево?
+    пер invalidChildCare: Булево?
+    пер vacationInfo: Булево?
+    пер vacationScheduleInfo: Булево?
+    пер form2NDFLRequest: Булево?
+    пер certificateAboutVacationBalanceRequest: Булево?
+    пер certificateFromEmployerRequest: Булево?
+    пер employeeAddress: Булево?
+    пер personalContactInfo: Булево?
+    пер personalInformationChangeRequest: Булево?
+    пер leaveEncashmentRequest: Булево?
+    пер fileForPrinterOutput: Булево?
+    пер documentScan: Булево?
+    пер fileWithElectronicSignature: Булево?
+    пер paperForm: Булево?
+    пер sendCopyToEMail: Булево?
+    пер voluntaryInsuranceContributions: Булево?
+    пер calculationMethodPercentage: Булево?
+    пер calculationMethodFixedAmount: Булево?
+    пер calculationMethodPercentageUpToAmount: Булево?
+    пер positionRequestInApplication: Булево?
+    пер positionRequestsInApplication: Булево?
+    пер correspondence: Булево?
+    пер extendedInformationChangeRequest: Булево?
+    пер personnelEdm: Булево?
+    пер joinToPersonnelEdmPaper: Булево? 
+    пер joinToPersonnelEdmElectronicSignature: Булево?
+    пер workgroups: Булево?
+    пер extendedApprovalRoles: Булево?  
+    пер companyInfo: Булево?
+    пер certificatesInfo: Булево?
+    пер documentsToBeSignedInfo: Булево?  
+    пер oneТimeAdditionalVacationPayment: Булево?
+    пер vacationMaterialAid: Булево?
+    пер recruitment: Булево?
+    пер showcaseOfVacancies: Булево?
+    пер staffAdaptation: Булево?
+    пер surveys: Булево?
+    пер testing: Булево?
+    пер assessment: Булево?
+    пер HrIntegration: Булево?
+    пер photoChangeAvaliable: Булево?
+    пер refusalToSign: Булево?
+    пер vacationDaysRemains: Булево?
+;
+
+@ВПодсистеме
+метод ПолучитьИспользуемуюФункциональность(ЗапросHttp: HttpСервисЗапрос, ФорматОбмена: Версия? = Неопределено)
+    пер СтруктураИспользуемойФункциональности = ЗаполнитьСтруктуруJson(ФорматОбмена)
+    ВебApiСервер.ОтправитьJson(ЗапросHttp, СтруктураИспользуемойФункциональности)        
+;
+
+@ВПодсистеме
+метод УстановитьИспользуемуюФункциональность(ЗапросHttp: HttpСервисЗапрос, ФорматОбмена: Версия? = Неопределено)
+    если ФорматОбмена == Неопределено
+        знч ДанныеJson = СервисыHttp.ИзвлечьДанныеJson(ЗапросHttp, Тип<ДанныеJson>)
+        УстановитьФункциональностьПоПодсистемам(ДанныеJson, ФорматОбмена)
+    иначе если ФорматОбмена >= Версия{2.3}
+        пер ДанныеJson_V2_3 = СервисыHttp.ИзвлечьДанныеJson(ЗапросHttp, Тип<ДанныеJson_V2_3>)
+        УстановитьФункциональностьПоПодсистемам(ДанныеJson_V2_3, ФорматОбмена)
+    иначе если ФорматОбмена >= Версия{2.0}
+        пер ДанныеJson_V2_0 = СервисыHttp.ИзвлечьДанныеJson(ЗапросHttp, Тип<ДанныеJson_V2_0>)
+        УстановитьФункциональностьПоПодсистемам(ДанныеJson_V2_0, ФорматОбмена)
+    иначе если ФорматОбмена >= Версия{1.0} 
+        пер ДанныеJson_V1_0 = СервисыHttp.ИзвлечьДанныеJson(ЗапросHttp, Тип<ДанныеJson_V1_0>)
+        УстановитьФункциональностьПоПодсистемам(ДанныеJson_V1_0, ФорматОбмена)
+    ;
+    
+;
+
+@ВПодсистеме
+метод УстановитьФункциональностьПоПодсистемам(ДанныеJson: ДанныеJson|ДанныеJson_V1_0|ДанныеJson_V2_0|ДанныеJson_V2_3, ФорматОбмена: Версия?)
+    исп Транзакции.Начать()
+    если ФорматОбмена == Неопределено
+        УстановитьИспользуемуюФункциональностьОбсуждений(ДанныеJson как ДанныеJson)
+        УстановитьИспользуемуюФункциональностьЗарплаты(ДанныеJson как ДанныеJson)
+        УстановитьИспользуемуюФункциональностьОбщегоНазначения(ДанныеJson как ДанныеJson)
+        УстановитьИспользуемуюФункциональностьОтпусков(ДанныеJson как ДанныеJson)
+        УстановитьИспользуемуюФункциональностьОтсутствий(ДанныеJson как ДанныеJson)
+        УстановитьИспользуемуюФункциональностьПриложения(ДанныеJson как ДанныеJson)
+        УстановитьИспользуемуюФункциональностьКомпания(ДанныеJson как ДанныеJson)
+        УстановитьИспользуемуюФункциональностьДокументы(ДанныеJson как ДанныеJson)
+        УстановитьИспользуемуюФункциональностьСправок(ДанныеJson как ДанныеJson)
+        УстановитьИспользуемуюФункциональностьФизлиц(ДанныеJson как ДанныеJson) 
+    иначе если ФорматОбмена >= Версия{2.3}
+        знч ДанныеJson_V2_0 = ДанныеJson_V2_0_Из_V2_3(ДанныеJson как ДанныеJson_V2_3)
+        знч ДанныеJson_V1_0 = ДанныеJson_V1_0_Из_V2_0(ДанныеJson_V2_0)
+        знч ДанныеJson_V0 = ДанныеJson_V0_Из_V1_0(ДанныеJson_V1_0)
+        УстановитьИспользуемуюФункциональностьОбсуждений(ДанныеJson_V0)
+        УстановитьИспользуемуюФункциональностьЗарплаты(ДанныеJson_V0)
+        УстановитьИспользуемуюФункциональностьОбщегоНазначения(ДанныеJson_V0)
+        УстановитьИспользуемуюФункциональностьОтсутствий(ДанныеJson_V0)
+        УстановитьИспользуемуюФункциональностьПриложения(ДанныеJson_V0)
+        УстановитьИспользуемуюФункциональностьКомпания(ДанныеJson_V0)
+        УстановитьИспользуемуюФункциональностьДокументы(ДанныеJson_V0)
+        УстановитьИспользуемуюФункциональностьФизлиц(ДанныеJson_V0)
+        ЗаполнитьДанныеJson_V1_0_Из_V0(ДанныеJson_V1_0, ДанныеJson_V0)
+        УстановитьИспользуемуюФункциональностьСправок(ДанныеJson_V1_0, ФорматОбмена)
+        ЗаполнитьДанныеJson_V2_0_Из_V1_0(ДанныеJson_V2_0, ДанныеJson_V1_0)
+        УстановитьИспользуемуюФункциональностьПодборПерсонала(ДанныеJson_V2_0)
+        УстановитьИспользуемуюФункциональностьАдаптации(ДанныеJson_V2_0)
+        УстановитьИспользуемуюФункциональностьАнкетирования(ДанныеJson_V2_0)
+        УстановитьИспользуемуюФункциональностьТестирования(ДанныеJson_V2_0)
+        УстановитьИспользуемуюФункциональностьОценки(ДанныеJson_V2_0)
+        УстановитьИспользование1СПерсонал(ДанныеJson_V2_0)
+        УстановитьИспользоватьОтказПодписывать(ДанныеJson_V2_0)
+        УстановитьИспользуемуюФункциональностьОтпусков_V2_3(ДанныеJson как ДанныеJson_V2_3)
+    иначе если ФорматОбмена >= Версия{2.0}
+        знч ДанныеJson_V1_0 = ДанныеJson_V1_0_Из_V2_0(ДанныеJson как ДанныеJson_V2_0)
+        знч ДанныеJson_V0 = ДанныеJson_V0_Из_V1_0(ДанныеJson_V1_0)
+        УстановитьИспользуемуюФункциональностьОбсуждений(ДанныеJson_V0)
+        УстановитьИспользуемуюФункциональностьЗарплаты(ДанныеJson_V0)
+        УстановитьИспользуемуюФункциональностьОбщегоНазначения(ДанныеJson_V0)
+        УстановитьИспользуемуюФункциональностьОтсутствий(ДанныеJson_V0)
+        УстановитьИспользуемуюФункциональностьПриложения(ДанныеJson_V0)
+        УстановитьИспользуемуюФункциональностьКомпания(ДанныеJson_V0)
+        УстановитьИспользуемуюФункциональностьДокументы(ДанныеJson_V0)
+        УстановитьИспользуемуюФункциональностьФизлиц(ДанныеJson_V0)
+        ЗаполнитьДанныеJson_V1_0_Из_V0(ДанныеJson_V1_0, ДанныеJson_V0)
+        УстановитьИспользуемуюФункциональностьСправок(ДанныеJson_V1_0, ФорматОбмена)
+        УстановитьИспользуемуюФункциональностьОтпусков_V1_0(ДанныеJson_V1_0)
+        ЗаполнитьДанныеJson_V2_0_Из_V1_0(ДанныеJson как ДанныеJson_V2_0, ДанныеJson_V1_0)
+        УстановитьИспользуемуюФункциональностьПодборПерсонала(ДанныеJson как ДанныеJson_V2_0)
+        УстановитьИспользуемуюФункциональностьАдаптации(ДанныеJson как ДанныеJson_V2_0)
+        УстановитьИспользуемуюФункциональностьАнкетирования(ДанныеJson как ДанныеJson_V2_0)
+        УстановитьИспользуемуюФункциональностьТестирования(ДанныеJson как ДанныеJson_V2_0)
+        УстановитьИспользуемуюФункциональностьОценки(ДанныеJson как ДанныеJson_V2_0)
+        УстановитьИспользуемуюФункциональностьСбораГрафиковОтпусков(ДанныеJson как ДанныеJson_V2_0)
+        УстановитьИспользование1СПерсонал(ДанныеJson как ДанныеJson_V2_0)
+        УстановитьИспользоватьОтказПодписывать(ДанныеJson как ДанныеJson_V2_0)
+    иначе если ФорматОбмена >= Версия{1.0}
+        знч ДанныеJson_V0 = ДанныеJson_V0_Из_V1_0(ДанныеJson как ДанныеJson_V1_0)
+        УстановитьИспользуемуюФункциональностьОбсуждений(ДанныеJson_V0)
+        УстановитьИспользуемуюФункциональностьЗарплаты(ДанныеJson_V0)
+        УстановитьИспользуемуюФункциональностьОбщегоНазначения(ДанныеJson_V0)
+        УстановитьИспользуемуюФункциональностьОтсутствий(ДанныеJson_V0)
+        УстановитьИспользуемуюФункциональностьПриложения(ДанныеJson_V0)
+        УстановитьИспользуемуюФункциональностьКомпания(ДанныеJson_V0)
+        УстановитьИспользуемуюФункциональностьДокументы(ДанныеJson_V0)
+        УстановитьИспользуемуюФункциональностьФизлиц(ДанныеJson_V0) 
+        ЗаполнитьДанныеJson_V1_0_Из_V0(ДанныеJson как ДанныеJson_V1_0, ДанныеJson_V0)
+        УстановитьИспользуемуюФункциональностьСправок(ДанныеJson как ДанныеJson_V1_0, ФорматОбмена)
+        УстановитьИспользуемуюФункциональностьОтпусков_V1_0(ДанныеJson как ДанныеJson_V1_0)
+    ;  
+;
+
+метод ЗаполнитьСтруктуруJson(ФорматОбмена: Версия?): ДанныеJson|ДанныеJson_V1_0|ДанныеJson_V2_0|ДанныеJson_V2_3  
+    пер ДанныеJson: ДанныеJson
+    ЗаполнитьИспользуемуюФункциональностьОбсуждений(ДанныеJson)
+    ЗаполнитьИспользуемуюФункциональностьЗарплаты(ДанныеJson)
+    ЗаполнитьИспользуемуюФункциональностьОтсутствий(ДанныеJson)
+    ЗаполнитьИспользуемуюФункциональностьФизическихЛиц(ДанныеJson)
+    ЗаполнитьИспользуемуюФункциональностьПриложения(ДанныеJson)
+    ЗаполнитьИспользуемуюФункциональностьКомпания(ДанныеJson)
+    ЗаполнитьИспользуемуюФункциональностьДокументы(ДанныеJson)
+    ЗаполнитьИспользуемуюФункциональностьОбщегоНазначения(ДанныеJson)
+    если ФорматОбмена == Неопределено
+        ЗаполнитьИспользуемуюФункциональностьСправок(ДанныеJson)
+        ЗаполнитьИспользуемуюФункциональностьОтпуска(ДанныеJson)
+        возврат ДанныеJson
+    иначе если ФорматОбмена >= Версия{2.3}
+        пер ДанныеJson_V1_0: ДанныеJson_V1_0
+        пер ДанныеJson_V2_0: ДанныеJson_V2_0
+        пер ДанныеJson_V2_3: ДанныеJson_V2_3
+        ЗаполнитьДанныеJson_V1_0_Из_V0(ДанныеJson_V1_0, ДанныеJson)
+        ЗаполнитьИспользуемуюФункциональностьСправок(ДанныеJson_V1_0, ФорматОбмена)
+        ЗаполнитьДанныеJson_V2_0_Из_V1_0(ДанныеJson_V2_0, ДанныеJson_V1_0)
+        ЗаполнитьИспользуемуюФункциональностьПодборПерсонала(ДанныеJson_V2_0)
+        ЗаполнитьИнтеграцияС1СПерсонал(ДанныеJson_V2_0)
+        ЗаполнитьИспользоватьОтказПодписывать(ДанныеJson_V2_0)
+        ЗаполнитьДанныеJson_V2_3_Из_V2_0(ДанныеJson_V2_3, ДанныеJson_V2_0)
+        ЗаполнитьИспользуемуюФункциональностьОтпуска_V2_3(ДанныеJson_V2_3)
+        возврат ДанныеJson_V2_3         
+    иначе если ФорматОбмена >= Версия{2.0}
+        пер ДанныеJson_V1_0: ДанныеJson_V1_0
+        пер ДанныеJson_V2_0: ДанныеJson_V2_0
+        ЗаполнитьДанныеJson_V1_0_Из_V0(ДанныеJson_V1_0, ДанныеJson)
+        ЗаполнитьИспользуемуюФункциональностьСправок(ДанныеJson_V1_0, ФорматОбмена)
+        ЗаполнитьИспользуемуюФункциональностьОтпуска_V1_0(ДанныеJson_V1_0)
+        ЗаполнитьДанныеJson_V2_0_Из_V1_0(ДанныеJson_V2_0, ДанныеJson_V1_0)
+        ЗаполнитьИспользуемуюФункциональностьПодборПерсонала(ДанныеJson_V2_0)
+        ЗаполнитьИнтеграцияС1СПерсонал(ДанныеJson_V2_0)
+        ЗаполнитьИспользоватьОтказПодписывать(ДанныеJson_V2_0)
+        возврат ДанныеJson_V2_0
+    иначе если ФорматОбмена >= Версия{1.0}
+        пер ДанныеJson_V1_0: ДанныеJson_V1_0
+        ЗаполнитьДанныеJson_V1_0_Из_V0(ДанныеJson_V1_0, ДанныеJson)
+        ЗаполнитьИспользуемуюФункциональностьСправок(ДанныеJson_V1_0, ФорматОбмена)
+        ЗаполнитьИспользуемуюФункциональностьОтпуска_V1_0(ДанныеJson_V1_0)
+        возврат ДанныеJson_V1_0
+    ;
+;
+
+метод ЗаполнитьДанныеJson_V1_0_Из_V0(ДанныеJson_V1_0: ДанныеJson_V1_0, ДанныеJson: ДанныеJson)
+        ДанныеJson_V1_0.salaryInfo =  ДанныеJson.salaryInfo 
+        ДанныеJson_V1_0.taxDeductionApplication =   ДанныеJson.taxDeductionApplication 
+        ДанныеJson_V1_0.absenceInfo =   ДанныеJson.absenceInfo 
+        ДанныеJson_V1_0.late =   ДанныеJson.late 
+        ДанныеJson_V1_0.illness =   ДанныеJson.illness 
+        ДанныеJson_V1_0.vacation =   ДанныеJson.vacation 
+        ДанныеJson_V1_0.studyLeave =   ДанныеJson.studyLeave 
+        ДанныеJson_V1_0.unpaidLeave =   ДанныеJson.unpaidLeave
+        ДанныеJson_V1_0.maternityLeave =   ДанныеJson.maternityLeave 
+        ДанныеJson_V1_0.parentalLeave =   ДанныеJson.parentalLeave 
+        ДанныеJson_V1_0.timeOff =   ДанныеJson.timeOff 
+        ДанныеJson_V1_0.businessTrip =   ДанныеJson.businessTrip 
+        ДанныеJson_V1_0.personalReason =   ДанныеJson.personalReason 
+        ДанныеJson_V1_0.invalidChildCare =   ДанныеJson.invalidChildCare 
+        ДанныеJson_V1_0.vacationInfo =   ДанныеJson.vacationInfo
+        ДанныеJson_V1_0.vacationScheduleInfo =  ДанныеJson.vacationScheduleInfo 
+        ДанныеJson_V1_0.form2NDFLRequest =  ДанныеJson.form2NDFLRequest 
+        ДанныеJson_V1_0.certificateFromEmployerRequest =  ДанныеJson.certificateFromEmployerRequest 
+        ДанныеJson_V1_0.employeeAddress = ДанныеJson.employeeAddress 
+        ДанныеJson_V1_0.personalContactInfo = ДанныеJson.personalContactInfo
+        ДанныеJson_V1_0.personalInformationChangeRequest = ДанныеJson.personalInformationChangeRequest 
+        ДанныеJson_V1_0.leaveEncashmentRequest = ДанныеJson.leaveEncashmentRequest 
+        ДанныеJson_V1_0.fileForPrinterOutput = ДанныеJson.fileForPrinterOutput 
+        ДанныеJson_V1_0.documentScan = ДанныеJson.documentScan
+        ДанныеJson_V1_0.fileWithElectronicSignature = ДанныеJson.fileWithElectronicSignature 
+        ДанныеJson_V1_0.paperForm = ДанныеJson.paperForm 
+        ДанныеJson_V1_0.sendCopyToEMail = ДанныеJson.sendCopyToEMail 
+        ДанныеJson_V1_0.voluntaryInsuranceContributions = ДанныеJson.voluntaryInsuranceContributions
+        ДанныеJson_V1_0.calculationMethodPercentage = ДанныеJson.calculationMethodPercentage 
+        ДанныеJson_V1_0.calculationMethodFixedAmount = ДанныеJson.calculationMethodFixedAmount 
+        ДанныеJson_V1_0.calculationMethodPercentageUpToAmount = ДанныеJson.calculationMethodPercentageUpToAmount
+        ДанныеJson_V1_0.positionRequestInApplication = ДанныеJson.positionRequestInApplication 
+        ДанныеJson_V1_0.positionRequestsInApplication = ДанныеJson.positionRequestsInApplication 
+        ДанныеJson_V1_0.correspondence = ДанныеJson.correspondence 
+        ДанныеJson_V1_0.extendedInformationChangeRequest = ДанныеJson.extendedInformationChangeRequest
+        ДанныеJson_V1_0.personnelEdm = ДанныеJson.personnelEdm 
+        ДанныеJson_V1_0.joinToPersonnelEdmPaper = ДанныеJson.joinToPersonnelEdmPaper 
+        ДанныеJson_V1_0.joinToPersonnelEdmElectronicSignature = ДанныеJson.joinToPersonnelEdmElectronicSignature 
+        ДанныеJson_V1_0.workgroups = ДанныеJson.workgroups 
+        ДанныеJson_V1_0.extendedApprovalRoles = ДанныеJson.extendedApprovalRoles 
+        ДанныеJson_V1_0.companyInfo = ДанныеJson.companyInfo 
+        ДанныеJson_V1_0.certificatesInfo = ДанныеJson.certificatesInfo
+        ДанныеJson_V1_0.documentsToBeSignedInfo = ДанныеJson.documentsToBeSignedInfo       
+;
+
+метод ЗаполнитьДанныеJson_V2_0_Из_V1_0(ДанныеJson_V2_0: ДанныеJson_V2_0, ДанныеJson_V1_0: ДанныеJson_V1_0)
+        ДанныеJson_V2_0.salaryInfo =  ДанныеJson_V1_0.salaryInfo 
+        ДанныеJson_V2_0.taxDeductionApplication =   ДанныеJson_V1_0.taxDeductionApplication 
+        ДанныеJson_V2_0.absenceInfo =   ДанныеJson_V1_0.absenceInfo 
+        ДанныеJson_V2_0.late =   ДанныеJson_V1_0.late 
+        ДанныеJson_V2_0.illness =   ДанныеJson_V1_0.illness 
+        ДанныеJson_V2_0.vacation =   ДанныеJson_V1_0.vacation 
+        ДанныеJson_V2_0.studyLeave =   ДанныеJson_V1_0.studyLeave 
+        ДанныеJson_V2_0.unpaidLeave =   ДанныеJson_V1_0.unpaidLeave
+        ДанныеJson_V2_0.maternityLeave =   ДанныеJson_V1_0.maternityLeave 
+        ДанныеJson_V2_0.parentalLeave =   ДанныеJson_V1_0.parentalLeave 
+        ДанныеJson_V2_0.timeOff =   ДанныеJson_V1_0.timeOff 
+        ДанныеJson_V2_0.businessTrip =   ДанныеJson_V1_0.businessTrip 
+        ДанныеJson_V2_0.personalReason =   ДанныеJson_V1_0.personalReason 
+        ДанныеJson_V2_0.invalidChildCare =   ДанныеJson_V1_0.invalidChildCare 
+        ДанныеJson_V2_0.vacationInfo =   ДанныеJson_V1_0.vacationInfo
+        ДанныеJson_V2_0.vacationScheduleInfo =  ДанныеJson_V1_0.vacationScheduleInfo 
+        ДанныеJson_V2_0.form2NDFLRequest =  ДанныеJson_V1_0.form2NDFLRequest 
+        ДанныеJson_V2_0.certificateFromEmployerRequest =  ДанныеJson_V1_0.certificateFromEmployerRequest 
+        ДанныеJson_V2_0.employeeAddress = ДанныеJson_V1_0.employeeAddress 
+        ДанныеJson_V2_0.personalContactInfo = ДанныеJson_V1_0.personalContactInfo
+        ДанныеJson_V2_0.personalInformationChangeRequest = ДанныеJson_V1_0.personalInformationChangeRequest 
+        ДанныеJson_V2_0.leaveEncashmentRequest = ДанныеJson_V1_0.leaveEncashmentRequest 
+        ДанныеJson_V2_0.fileForPrinterOutput = ДанныеJson_V1_0.fileForPrinterOutput 
+        ДанныеJson_V2_0.documentScan = ДанныеJson_V1_0.documentScan
+        ДанныеJson_V2_0.fileWithElectronicSignature = ДанныеJson_V1_0.fileWithElectronicSignature 
+        ДанныеJson_V2_0.paperForm = ДанныеJson_V1_0.paperForm 
+        ДанныеJson_V2_0.sendCopyToEMail = ДанныеJson_V1_0.sendCopyToEMail 
+        ДанныеJson_V2_0.voluntaryInsuranceContributions = ДанныеJson_V1_0.voluntaryInsuranceContributions
+        ДанныеJson_V2_0.calculationMethodPercentage = ДанныеJson_V1_0.calculationMethodPercentage 
+        ДанныеJson_V2_0.calculationMethodFixedAmount = ДанныеJson_V1_0.calculationMethodFixedAmount 
+        ДанныеJson_V2_0.calculationMethodPercentageUpToAmount = ДанныеJson_V1_0.calculationMethodPercentageUpToAmount
+        ДанныеJson_V2_0.positionRequestInApplication = ДанныеJson_V1_0.positionRequestInApplication 
+        ДанныеJson_V2_0.positionRequestsInApplication = ДанныеJson_V1_0.positionRequestsInApplication 
+        ДанныеJson_V2_0.correspondence = ДанныеJson_V1_0.correspondence 
+        ДанныеJson_V2_0.extendedInformationChangeRequest = ДанныеJson_V1_0.extendedInformationChangeRequest
+        ДанныеJson_V2_0.personnelEdm = ДанныеJson_V1_0.personnelEdm 
+        ДанныеJson_V2_0.joinToPersonnelEdmPaper = ДанныеJson_V1_0.joinToPersonnelEdmPaper 
+        ДанныеJson_V2_0.joinToPersonnelEdmElectronicSignature = ДанныеJson_V1_0.joinToPersonnelEdmElectronicSignature 
+        ДанныеJson_V2_0.workgroups = ДанныеJson_V1_0.workgroups 
+        ДанныеJson_V2_0.extendedApprovalRoles = ДанныеJson_V1_0.extendedApprovalRoles 
+        ДанныеJson_V2_0.companyInfo = ДанныеJson_V1_0.companyInfo 
+        ДанныеJson_V2_0.certificatesInfo = ДанныеJson_V1_0.certificatesInfo
+        ДанныеJson_V2_0.documentsToBeSignedInfo = ДанныеJson_V1_0.documentsToBeSignedInfo  
+        ДанныеJson_V2_0.oneТimeAdditionalVacationPayment = ДанныеJson_V1_0.oneТimeAdditionalVacationPayment
+        ДанныеJson_V2_0.vacationMaterialAid = ДанныеJson_V1_0.vacationMaterialAid       
+;
+
+метод ЗаполнитьДанныеJson_V2_3_Из_V2_0(ДанныеJson_V2_3: ДанныеJson_V2_3, ДанныеJson_V2_0: ДанныеJson_V2_0)
+        ДанныеJson_V2_3.salaryInfo =  ДанныеJson_V2_0.salaryInfo 
+        ДанныеJson_V2_3.taxDeductionApplication =   ДанныеJson_V2_0.taxDeductionApplication 
+        ДанныеJson_V2_3.absenceInfo =   ДанныеJson_V2_0.absenceInfo 
+        ДанныеJson_V2_3.late =   ДанныеJson_V2_0.late 
+        ДанныеJson_V2_3.illness =   ДанныеJson_V2_0.illness 
+        ДанныеJson_V2_3.vacation =   ДанныеJson_V2_0.vacation 
+        ДанныеJson_V2_3.studyLeave =   ДанныеJson_V2_0.studyLeave 
+        ДанныеJson_V2_3.unpaidLeave =   ДанныеJson_V2_0.unpaidLeave
+        ДанныеJson_V2_3.maternityLeave =   ДанныеJson_V2_0.maternityLeave 
+        ДанныеJson_V2_3.parentalLeave =   ДанныеJson_V2_0.parentalLeave 
+        ДанныеJson_V2_3.timeOff =   ДанныеJson_V2_0.timeOff 
+        ДанныеJson_V2_3.businessTrip =   ДанныеJson_V2_0.businessTrip 
+        ДанныеJson_V2_3.personalReason =   ДанныеJson_V2_0.personalReason 
+        ДанныеJson_V2_3.invalidChildCare =   ДанныеJson_V2_0.invalidChildCare 
+        ДанныеJson_V2_3.vacationInfo =   ДанныеJson_V2_0.vacationInfo
+        ДанныеJson_V2_3.vacationScheduleInfo =  ДанныеJson_V2_0.vacationScheduleInfo 
+        ДанныеJson_V2_3.form2NDFLRequest =  ДанныеJson_V2_0.form2NDFLRequest 
+        ДанныеJson_V2_3.certificateFromEmployerRequest =  ДанныеJson_V2_0.certificateFromEmployerRequest 
+        ДанныеJson_V2_3.employeeAddress = ДанныеJson_V2_0.employeeAddress 
+        ДанныеJson_V2_3.personalContactInfo = ДанныеJson_V2_0.personalContactInfo
+        ДанныеJson_V2_3.personalInformationChangeRequest = ДанныеJson_V2_0.personalInformationChangeRequest 
+        ДанныеJson_V2_3.leaveEncashmentRequest = ДанныеJson_V2_0.leaveEncashmentRequest 
+        ДанныеJson_V2_3.fileForPrinterOutput = ДанныеJson_V2_0.fileForPrinterOutput 
+        ДанныеJson_V2_3.documentScan = ДанныеJson_V2_0.documentScan
+        ДанныеJson_V2_3.fileWithElectronicSignature = ДанныеJson_V2_0.fileWithElectronicSignature 
+        ДанныеJson_V2_3.paperForm = ДанныеJson_V2_0.paperForm 
+        ДанныеJson_V2_3.sendCopyToEMail = ДанныеJson_V2_0.sendCopyToEMail 
+        ДанныеJson_V2_3.voluntaryInsuranceContributions = ДанныеJson_V2_0.voluntaryInsuranceContributions
+        ДанныеJson_V2_3.calculationMethodPercentage = ДанныеJson_V2_0.calculationMethodPercentage 
+        ДанныеJson_V2_3.calculationMethodFixedAmount = ДанныеJson_V2_0.calculationMethodFixedAmount 
+        ДанныеJson_V2_3.calculationMethodPercentageUpToAmount = ДанныеJson_V2_0.calculationMethodPercentageUpToAmount
+        ДанныеJson_V2_3.positionRequestInApplication = ДанныеJson_V2_0.positionRequestInApplication 
+        ДанныеJson_V2_3.positionRequestsInApplication = ДанныеJson_V2_0.positionRequestsInApplication 
+        ДанныеJson_V2_3.correspondence = ДанныеJson_V2_0.correspondence 
+        ДанныеJson_V2_3.extendedInformationChangeRequest = ДанныеJson_V2_0.extendedInformationChangeRequest
+        ДанныеJson_V2_3.personnelEdm = ДанныеJson_V2_0.personnelEdm 
+        ДанныеJson_V2_3.joinToPersonnelEdmPaper = ДанныеJson_V2_0.joinToPersonnelEdmPaper 
+        ДанныеJson_V2_3.joinToPersonnelEdmElectronicSignature = ДанныеJson_V2_0.joinToPersonnelEdmElectronicSignature 
+        ДанныеJson_V2_3.workgroups = ДанныеJson_V2_0.workgroups 
+        ДанныеJson_V2_3.extendedApprovalRoles = ДанныеJson_V2_0.extendedApprovalRoles 
+        ДанныеJson_V2_3.companyInfo = ДанныеJson_V2_0.companyInfo 
+        ДанныеJson_V2_3.certificatesInfo = ДанныеJson_V2_0.certificatesInfo
+        ДанныеJson_V2_3.documentsToBeSignedInfo = ДанныеJson_V2_0.documentsToBeSignedInfo  
+        ДанныеJson_V2_3.oneТimeAdditionalVacationPayment = ДанныеJson_V2_0.oneТimeAdditionalVacationPayment
+        ДанныеJson_V2_3.vacationMaterialAid = ДанныеJson_V2_0.vacationMaterialAid 
+        ДанныеJson_V2_3.recruitment = ДанныеJson_V2_0.recruitment
+        ДанныеJson_V2_3.showcaseOfVacancies = ДанныеJson_V2_0.showcaseOfVacancies
+        ДанныеJson_V2_3.staffAdaptation = ДанныеJson_V2_0.staffAdaptation
+        ДанныеJson_V2_3.surveys = ДанныеJson_V2_0.surveys
+        ДанныеJson_V2_3.testing = ДанныеJson_V2_0.testing
+        ДанныеJson_V2_3.assessment = ДанныеJson_V2_0.assessment
+        ДанныеJson_V2_3.HrIntegration = ДанныеJson_V2_0.HrIntegration
+        ДанныеJson_V2_3.photoChangeAvaliable = ДанныеJson_V2_0.photoChangeAvaliable
+        ДанныеJson_V2_3.refusalToSign = ДанныеJson_V2_0.refusalToSign       
+;
+
+метод ДанныеJson_V0_Из_V1_0(ДанныеJson: ДанныеJson_V1_0): ДанныеJson
+        пер ДанныеJson_V0 = новый ДанныеJson()
+        ДанныеJson_V0.salaryInfo =  ДанныеJson.salaryInfo 
+        ДанныеJson_V0.taxDeductionApplication =   ДанныеJson.taxDeductionApplication 
+        ДанныеJson_V0.absenceInfo =   ДанныеJson.absenceInfo 
+        ДанныеJson_V0.late =   ДанныеJson.late 
+        ДанныеJson_V0.illness =   ДанныеJson.illness 
+        ДанныеJson_V0.vacation =   ДанныеJson.vacation 
+        ДанныеJson_V0.studyLeave =   ДанныеJson.studyLeave 
+        ДанныеJson_V0.unpaidLeave =   ДанныеJson.unpaidLeave
+        ДанныеJson_V0.maternityLeave =   ДанныеJson.maternityLeave 
+        ДанныеJson_V0.parentalLeave =   ДанныеJson.parentalLeave 
+        ДанныеJson_V0.timeOff =   ДанныеJson.timeOff 
+        ДанныеJson_V0.businessTrip =   ДанныеJson.businessTrip 
+        ДанныеJson_V0.personalReason =   ДанныеJson.personalReason 
+        ДанныеJson_V0.invalidChildCare =   ДанныеJson.invalidChildCare 
+        ДанныеJson_V0.vacationInfo =   ДанныеJson.vacationInfo
+        ДанныеJson_V0.vacationScheduleInfo =  ДанныеJson.vacationScheduleInfo 
+        ДанныеJson_V0.form2NDFLRequest =  ДанныеJson.form2NDFLRequest 
+        ДанныеJson_V0.certificateFromEmployerRequest =  ДанныеJson.certificateFromEmployerRequest 
+        ДанныеJson_V0.employeeAddress = ДанныеJson.employeeAddress 
+        ДанныеJson_V0.personalContactInfo = ДанныеJson.personalContactInfo
+        ДанныеJson_V0.personalInformationChangeRequest = ДанныеJson.personalInformationChangeRequest 
+        ДанныеJson_V0.leaveEncashmentRequest = ДанныеJson.leaveEncashmentRequest 
+        ДанныеJson_V0.fileForPrinterOutput = ДанныеJson.fileForPrinterOutput 
+        ДанныеJson_V0.documentScan = ДанныеJson.documentScan
+        ДанныеJson_V0.fileWithElectronicSignature = ДанныеJson.fileWithElectronicSignature 
+        ДанныеJson_V0.paperForm = ДанныеJson.paperForm 
+        ДанныеJson_V0.sendCopyToEMail = ДанныеJson.sendCopyToEMail 
+        ДанныеJson_V0.voluntaryInsuranceContributions = ДанныеJson.voluntaryInsuranceContributions
+        ДанныеJson_V0.calculationMethodPercentage = ДанныеJson.calculationMethodPercentage 
+        ДанныеJson_V0.calculationMethodFixedAmount = ДанныеJson.calculationMethodFixedAmount 
+        ДанныеJson_V0.calculationMethodPercentageUpToAmount = ДанныеJson.calculationMethodPercentageUpToAmount
+        ДанныеJson_V0.positionRequestInApplication = ДанныеJson.positionRequestInApplication 
+        ДанныеJson_V0.positionRequestsInApplication = ДанныеJson.positionRequestsInApplication 
+        ДанныеJson_V0.correspondence = ДанныеJson.correspondence 
+        ДанныеJson_V0.extendedInformationChangeRequest = ДанныеJson.extendedInformationChangeRequest
+        ДанныеJson_V0.personnelEdm = ДанныеJson.personnelEdm 
+        ДанныеJson_V0.joinToPersonnelEdmPaper = ДанныеJson.joinToPersonnelEdmPaper 
+        ДанныеJson_V0.joinToPersonnelEdmElectronicSignature = ДанныеJson.joinToPersonnelEdmElectronicSignature 
+        ДанныеJson_V0.workgroups = ДанныеJson.workgroups 
+        ДанныеJson_V0.extendedApprovalRoles = ДанныеJson.extendedApprovalRoles 
+        ДанныеJson_V0.companyInfo = ДанныеJson.companyInfo 
+        ДанныеJson_V0.certificatesInfo = ДанныеJson.certificatesInfo
+        ДанныеJson_V0.documentsToBeSignedInfo = ДанныеJson.documentsToBeSignedInfo       
+        возврат ДанныеJson_V0 
+;
+
+метод ДанныеJson_V1_0_Из_V2_0(ДанныеJson: ДанныеJson_V2_0): ДанныеJson_V1_0
+        пер ДанныеJson_V1_0 = новый ДанныеJson_V1_0()
+        ДанныеJson_V1_0.salaryInfo =  ДанныеJson.salaryInfo 
+        ДанныеJson_V1_0.taxDeductionApplication =   ДанныеJson.taxDeductionApplication 
+        ДанныеJson_V1_0.absenceInfo =   ДанныеJson.absenceInfo 
+        ДанныеJson_V1_0.late =   ДанныеJson.late 
+        ДанныеJson_V1_0.illness =   ДанныеJson.illness 
+        ДанныеJson_V1_0.vacation =   ДанныеJson.vacation 
+        ДанныеJson_V1_0.studyLeave =   ДанныеJson.studyLeave 
+        ДанныеJson_V1_0.unpaidLeave =   ДанныеJson.unpaidLeave
+        ДанныеJson_V1_0.maternityLeave =   ДанныеJson.maternityLeave 
+        ДанныеJson_V1_0.parentalLeave =   ДанныеJson.parentalLeave 
+        ДанныеJson_V1_0.timeOff =   ДанныеJson.timeOff 
+        ДанныеJson_V1_0.businessTrip =   ДанныеJson.businessTrip 
+        ДанныеJson_V1_0.personalReason =   ДанныеJson.personalReason 
+        ДанныеJson_V1_0.invalidChildCare =   ДанныеJson.invalidChildCare 
+        ДанныеJson_V1_0.vacationInfo =   ДанныеJson.vacationInfo
+        ДанныеJson_V1_0.vacationScheduleInfo =  ДанныеJson.vacationScheduleInfo 
+        ДанныеJson_V1_0.form2NDFLRequest =  ДанныеJson.form2NDFLRequest 
+        ДанныеJson_V1_0.certificateFromEmployerRequest =  ДанныеJson.certificateFromEmployerRequest 
+        ДанныеJson_V1_0.employeeAddress = ДанныеJson.employeeAddress 
+        ДанныеJson_V1_0.personalContactInfo = ДанныеJson.personalContactInfo
+        ДанныеJson_V1_0.personalInformationChangeRequest = ДанныеJson.personalInformationChangeRequest 
+        ДанныеJson_V1_0.leaveEncashmentRequest = ДанныеJson.leaveEncashmentRequest 
+        ДанныеJson_V1_0.fileForPrinterOutput = ДанныеJson.fileForPrinterOutput 
+        ДанныеJson_V1_0.documentScan = ДанныеJson.documentScan
+        ДанныеJson_V1_0.fileWithElectronicSignature = ДанныеJson.fileWithElectronicSignature 
+        ДанныеJson_V1_0.paperForm = ДанныеJson.paperForm 
+        ДанныеJson_V1_0.sendCopyToEMail = ДанныеJson.sendCopyToEMail 
+        ДанныеJson_V1_0.voluntaryInsuranceContributions = ДанныеJson.voluntaryInsuranceContributions
+        ДанныеJson_V1_0.calculationMethodPercentage = ДанныеJson.calculationMethodPercentage 
+        ДанныеJson_V1_0.calculationMethodFixedAmount = ДанныеJson.calculationMethodFixedAmount 
+        ДанныеJson_V1_0.calculationMethodPercentageUpToAmount = ДанныеJson.calculationMethodPercentageUpToAmount
+        ДанныеJson_V1_0.positionRequestInApplication = ДанныеJson.positionRequestInApplication 
+        ДанныеJson_V1_0.positionRequestsInApplication = ДанныеJson.positionRequestsInApplication 
+        ДанныеJson_V1_0.correspondence = ДанныеJson.correspondence 
+        ДанныеJson_V1_0.extendedInformationChangeRequest = ДанныеJson.extendedInformationChangeRequest
+        ДанныеJson_V1_0.personnelEdm = ДанныеJson.personnelEdm 
+        ДанныеJson_V1_0.joinToPersonnelEdmPaper = ДанныеJson.joinToPersonnelEdmPaper 
+        ДанныеJson_V1_0.joinToPersonnelEdmElectronicSignature = ДанныеJson.joinToPersonnelEdmElectronicSignature 
+        ДанныеJson_V1_0.workgroups = ДанныеJson.workgroups 
+        ДанныеJson_V1_0.extendedApprovalRoles = ДанныеJson.extendedApprovalRoles 
+        ДанныеJson_V1_0.companyInfo = ДанныеJson.companyInfo 
+        ДанныеJson_V1_0.certificatesInfo = ДанныеJson.certificatesInfo
+        ДанныеJson_V1_0.documentsToBeSignedInfo = ДанныеJson.documentsToBeSignedInfo
+        ДанныеJson_V1_0.oneТimeAdditionalVacationPayment = ДанныеJson.oneТimeAdditionalVacationPayment 
+        ДанныеJson_V1_0.vacationMaterialAid = ДанныеJson.vacationMaterialAid       
+        возврат ДанныеJson_V1_0 
+;
+
+метод ДанныеJson_V2_0_Из_V2_3(ДанныеJson: ДанныеJson_V2_3): ДанныеJson_V2_0
+        пер ДанныеJson_V2_0 = новый ДанныеJson_V2_0()
+        ДанныеJson_V2_0.salaryInfo =  ДанныеJson.salaryInfo 
+        ДанныеJson_V2_0.taxDeductionApplication =   ДанныеJson.taxDeductionApplication 
+        ДанныеJson_V2_0.absenceInfo =   ДанныеJson.absenceInfo 
+        ДанныеJson_V2_0.late =   ДанныеJson.late 
+        ДанныеJson_V2_0.illness =   ДанныеJson.illness 
+        ДанныеJson_V2_0.vacation =   ДанныеJson.vacation 
+        ДанныеJson_V2_0.studyLeave =   ДанныеJson.studyLeave 
+        ДанныеJson_V2_0.unpaidLeave =   ДанныеJson.unpaidLeave
+        ДанныеJson_V2_0.maternityLeave =   ДанныеJson.maternityLeave 
+        ДанныеJson_V2_0.parentalLeave =   ДанныеJson.parentalLeave 
+        ДанныеJson_V2_0.timeOff =   ДанныеJson.timeOff 
+        ДанныеJson_V2_0.businessTrip =   ДанныеJson.businessTrip 
+        ДанныеJson_V2_0.personalReason =   ДанныеJson.personalReason 
+        ДанныеJson_V2_0.invalidChildCare =   ДанныеJson.invalidChildCare 
+        ДанныеJson_V2_0.vacationInfo =   ДанныеJson.vacationInfo
+        ДанныеJson_V2_0.vacationScheduleInfo =  ДанныеJson.vacationScheduleInfo 
+        ДанныеJson_V2_0.form2NDFLRequest =  ДанныеJson.form2NDFLRequest 
+        ДанныеJson_V2_0.certificateFromEmployerRequest =  ДанныеJson.certificateFromEmployerRequest 
+        ДанныеJson_V2_0.employeeAddress = ДанныеJson.employeeAddress 
+        ДанныеJson_V2_0.personalContactInfo = ДанныеJson.personalContactInfo
+        ДанныеJson_V2_0.personalInformationChangeRequest = ДанныеJson.personalInformationChangeRequest 
+        ДанныеJson_V2_0.leaveEncashmentRequest = ДанныеJson.leaveEncashmentRequest 
+        ДанныеJson_V2_0.fileForPrinterOutput = ДанныеJson.fileForPrinterOutput 
+        ДанныеJson_V2_0.documentScan = ДанныеJson.documentScan
+        ДанныеJson_V2_0.fileWithElectronicSignature = ДанныеJson.fileWithElectronicSignature 
+        ДанныеJson_V2_0.paperForm = ДанныеJson.paperForm 
+        ДанныеJson_V2_0.sendCopyToEMail = ДанныеJson.sendCopyToEMail 
+        ДанныеJson_V2_0.voluntaryInsuranceContributions = ДанныеJson.voluntaryInsuranceContributions
+        ДанныеJson_V2_0.calculationMethodPercentage = ДанныеJson.calculationMethodPercentage 
+        ДанныеJson_V2_0.calculationMethodFixedAmount = ДанныеJson.calculationMethodFixedAmount 
+        ДанныеJson_V2_0.calculationMethodPercentageUpToAmount = ДанныеJson.calculationMethodPercentageUpToAmount
+        ДанныеJson_V2_0.positionRequestInApplication = ДанныеJson.positionRequestInApplication 
+        ДанныеJson_V2_0.positionRequestsInApplication = ДанныеJson.positionRequestsInApplication 
+        ДанныеJson_V2_0.correspondence = ДанныеJson.correspondence 
+        ДанныеJson_V2_0.extendedInformationChangeRequest = ДанныеJson.extendedInformationChangeRequest
+        ДанныеJson_V2_0.personnelEdm = ДанныеJson.personnelEdm 
+        ДанныеJson_V2_0.joinToPersonnelEdmPaper = ДанныеJson.joinToPersonnelEdmPaper 
+        ДанныеJson_V2_0.joinToPersonnelEdmElectronicSignature = ДанныеJson.joinToPersonnelEdmElectronicSignature 
+        ДанныеJson_V2_0.workgroups = ДанныеJson.workgroups 
+        ДанныеJson_V2_0.extendedApprovalRoles = ДанныеJson.extendedApprovalRoles 
+        ДанныеJson_V2_0.companyInfo = ДанныеJson.companyInfo 
+        ДанныеJson_V2_0.certificatesInfo = ДанныеJson.certificatesInfo
+        ДанныеJson_V2_0.documentsToBeSignedInfo = ДанныеJson.documentsToBeSignedInfo
+        ДанныеJson_V2_0.oneТimeAdditionalVacationPayment = ДанныеJson.oneТimeAdditionalVacationPayment 
+        ДанныеJson_V2_0.vacationMaterialAid = ДанныеJson.vacationMaterialAid 
+        ДанныеJson_V2_0.recruitment = ДанныеJson.recruitment
+        ДанныеJson_V2_0.showcaseOfVacancies = ДанныеJson.showcaseOfVacancies
+        ДанныеJson_V2_0.staffAdaptation = ДанныеJson.staffAdaptation
+        ДанныеJson_V2_0.surveys = ДанныеJson.surveys
+        ДанныеJson_V2_0.testing = ДанныеJson.testing
+        ДанныеJson_V2_0.assessment = ДанныеJson.assessment
+        ДанныеJson_V2_0.HrIntegration = ДанныеJson.HrIntegration
+        ДанныеJson_V2_0.photoChangeAvaliable = ДанныеJson.photoChangeAvaliable
+        ДанныеJson_V2_0.refusalToSign = ДанныеJson.refusalToSign      
+        возврат ДанныеJson_V2_0 
+;
+
+метод ЗаполнитьИспользуемуюФункциональностьОбщегоНазначения(ДанныеJson: ДанныеJson)
+    пер ФункциональныеОпции = ОбщегоНазначения.ПолучитьФункциональныеОпции()
+    ДанныеJson.fileForPrinterOutput = ФункциональныеОпции.ФайлДляВыводаНаПринтер
+    ДанныеJson.documentScan = ФункциональныеОпции.СканДокумента
+    ДанныеJson.fileWithElectronicSignature =  ФункциональныеОпции.ФайлСЭлектроннойПодписью
+    ДанныеJson.paperForm = ФункциональныеОпции.ВБумажномВиде
+    ДанныеJson.sendCopyToEMail = ФункциональныеОпции.КопияНаПочту
+;
+
+метод ЗаполнитьИспользуемуюФункциональностьОбсуждений(ДанныеJson: ДанныеJson)
+    пер ФункциональныеОпции = Обсуждения.ПолучитьФункциональныеОпции()
+    ДанныеJson.correspondence = ФункциональныеОпции.Обсуждения   
+;
+
+метод ЗаполнитьИспользуемуюФункциональностьЗарплаты(ДанныеJson: ДанныеJson)
+    пер ФункциональныеОпции = Зарплата.ПолучитьФункциональныеОпции()
+    ДанныеJson.salaryInfo = ФункциональныеОпции.ИнформацияОЗарплате
+    ДанныеJson.taxDeductionApplication = ФункциональныеОпции.ЗаявленияНаНалоговыеВычеты
+    ДанныеJson.voluntaryInsuranceContributions = ФункциональныеОпции.ЗаявленияНаУдержаниеДсвВПфр
+    ДанныеJson.calculationMethodPercentage = ФункциональныеОпции.СпособРасчетаУдержанияПроцентом
+    ДанныеJson.calculationMethodFixedAmount = ФункциональныеОпции.СпособРасчетаУдержанияСуммой
+    ДанныеJson.calculationMethodPercentageUpToAmount = ФункциональныеОпции.СпособРасчетаУдержанияПроцентомНеБолееЗаданнойСуммы   
+;
+
+метод ЗаполнитьИспользуемуюФункциональностьОтпуска(ДанныеJson: ДанныеJson)
+    пер ФункциональныеОпции = Отпуск.ПолучитьФункциональныеОпции()
+    ДанныеJson.vacation = ФункциональныеОпции.Отпуск
+    ДанныеJson.unpaidLeave = ФункциональныеОпции.ОтпускЗаСвойСчет
+    ДанныеJson.vacationInfo = ФункциональныеОпции.ИнформацияОбОтпусках
+    ДанныеJson.vacationScheduleInfo = ФункциональныеОпции.ИнформацияОГрафикеОтпусков
+    ДанныеJson.leaveEncashmentRequest = ФункциональныеОпции.ЗаявленияНаКомпенсациюОтпуска
+;
+
+метод ЗаполнитьИспользуемуюФункциональностьОтпуска_V1_0(ДанныеJson: ДанныеJson_V1_0)
+    пер ФункциональныеОпции = Отпуск.ПолучитьФункциональныеОпции()
+    ДанныеJson.vacation = ФункциональныеОпции.Отпуск
+    ДанныеJson.unpaidLeave = ФункциональныеОпции.ОтпускЗаСвойСчет
+    ДанныеJson.vacationInfo = ФункциональныеОпции.ИнформацияОбОтпусках
+    ДанныеJson.vacationScheduleInfo = ФункциональныеОпции.ИнформацияОГрафикеОтпусков
+    ДанныеJson.leaveEncashmentRequest = ФункциональныеОпции.ЗаявленияНаКомпенсациюОтпуска
+    ДанныеJson.oneТimeAdditionalVacationPayment = ФункциональныеОпции.ИспользоватьЕдиновременнуюВыплатуКОтпуску
+    ДанныеJson.vacationMaterialAid = ФункциональныеОпции.ИспользоватьМатериальнуюПомощьПриОтпуске
+;
+
+метод ЗаполнитьИспользуемуюФункциональностьОтпуска_V2_3(ДанныеJson: ДанныеJson_V2_3)
+    пер ФункциональныеОпции = Отпуск.ПолучитьФункциональныеОпции()
+    ДанныеJson.vacation = ФункциональныеОпции.Отпуск
+    ДанныеJson.unpaidLeave = ФункциональныеОпции.ОтпускЗаСвойСчет
+    ДанныеJson.vacationInfo = ФункциональныеОпции.ИнформацияОбОтпусках
+    ДанныеJson.vacationScheduleInfo = ФункциональныеОпции.ИнформацияОГрафикеОтпусков
+    ДанныеJson.leaveEncashmentRequest = ФункциональныеОпции.ЗаявленияНаКомпенсациюОтпуска
+    ДанныеJson.oneТimeAdditionalVacationPayment = ФункциональныеОпции.ИспользоватьЕдиновременнуюВыплатуКОтпуску
+    ДанныеJson.vacationMaterialAid = ФункциональныеОпции.ИспользоватьМатериальнуюПомощьПриОтпуске
+    ДанныеJson.vacationDaysRemains = ФункциональныеОпции.ИнформацияОбОстаткахОтпусков
+;
+
+метод ЗаполнитьИспользуемуюФункциональностьОтсутствий(ДанныеJson: ДанныеJson)
+    пер ФункциональныеОпции = Отсутствия.ПолучитьФункциональныеОпции()
+    ДанныеJson.absenceInfo = ФункциональныеОпции.ИнформацияОбОтсутствиях
+    ДанныеJson.late = ФункциональныеОпции.Опоздание
+    ДанныеJson.illness = ФункциональныеОпции.Болезнь
+    ДанныеJson.studyLeave = ФункциональныеОпции.УчебныйОтпуск
+    ДанныеJson.maternityLeave = ФункциональныеОпции.ОтпускПоБеременностиИРодам
+    ДанныеJson.parentalLeave = ФункциональныеОпции.ОтпускПоУходуЗаРебенком
+    ДанныеJson.timeOff = ФункциональныеОпции.Отгул
+    ДанныеJson.businessTrip = ФункциональныеОпции.Командировка
+    ДанныеJson.personalReason = ФункциональныеОпции.ЛичныеОбстоятельства
+    ДанныеJson.invalidChildCare = ФункциональныеОпции.УходЗаРебенкомИнвалидом
+    ДанныеJson.positionRequestInApplication = ФункциональныеОпции.ЗапросМестаРаботыВЗаявлениях
+    ДанныеJson.positionRequestsInApplication = ФункциональныеОпции.ЗапросМестаРаботыВЗаявлениях
+;
+
+метод ЗаполнитьИспользуемуюФункциональностьСправок(ДанныеJson: ДанныеJson|ДанныеJson_V1_0, ФорматОбмена: Версия? = Неопределено)
+    пер ФункциональныеОпции = Справки.ПолучитьФункциональныеОпции()
+    если ФорматОбмена == Неопределено
+        (ДанныеJson как ДанныеJson).form2NDFLRequest = ФункциональныеОпции.Справка2НДФЛ
+        (ДанныеJson как ДанныеJson).certificateFromEmployerRequest = ФункциональныеОпции.СправкаСМестаРаботы
+        (ДанныеJson как ДанныеJson).certificatesInfo = ФункциональныеОпции.ИнформацияОСправках
+    иначе если ФорматОбмена >= Версия{1.0}
+        (ДанныеJson как ДанныеJson_V1_0).form2NDFLRequest = ФункциональныеОпции.Справка2НДФЛ
+        (ДанныеJson как ДанныеJson_V1_0).certificateFromEmployerRequest = ФункциональныеОпции.СправкаСМестаРаботы
+        (ДанныеJson как ДанныеJson_V1_0).certificateAboutVacationBalanceRequest = ФункциональныеОпции.СправкаПоОстаткамОтпуска
+        (ДанныеJson как ДанныеJson_V1_0).certificatesInfo = ФункциональныеОпции.ИнформацияОСправках
+    ;     
+;
+
+метод ЗаполнитьИспользуемуюФункциональностьФизическихЛиц(ДанныеJson: ДанныеJson)
+    пер ФункциональныеОпции = ВладельцыКабинетов.ПолучитьФункциональныеОпции()
+    ДанныеJson.personalInformationChangeRequest = ФункциональныеОпции.ЗапросНаИзменениеЛичныхДанных
+    ДанныеJson.extendedInformationChangeRequest = ФункциональныеОпции.РасширенныйЗапросНаИзменениеЛичныхДанных
+    ДанныеJson.personnelEdm = ФункциональныеОпции.ПоказыватьФлагКэдо
+    ДанныеJson.joinToPersonnelEdmPaper = ФункциональныеОпции.ПолучениеСогласияКэдоНаБумаге
+    ДанныеJson.joinToPersonnelEdmElectronicSignature = ФункциональныеОпции.ПолучениеСогласияКэдоУнэп
+    ДанныеJson.personalContactInfo = ФункциональныеОпции.ФизическоеЛицоЛичнаяКонтакатнаяИнформация
+    ДанныеJson.employeeAddress = ФункциональныеОпции.ФизическоеЛицоАдреса
+;
+
+метод ЗаполнитьИспользуемуюФункциональностьКомпания(ДанныеJson: ДанныеJson)
+    пер ФункциональныеОпции = Компания.ПолучитьФункциональныеОпции()
+    ДанныеJson.companyInfo = ФункциональныеОпции.ИнформацияОКомпании
+    ДанныеJson.workgroups = ФункциональныеОпции.ИспользоватьРабочиеГруппы
+    ДанныеJson.extendedApprovalRoles = ФункциональныеОпции.РасширенныеРолиСогласующих
+;
+
+метод ЗаполнитьИспользуемуюФункциональностьДокументы(ДанныеJson: ДанныеJson)
+    пер ФункциональныеОпции = ПолученныеДокументы.ПолучитьФункциональныеОпции()
+    ДанныеJson.documentsToBeSignedInfo = ФункциональныеОпции.ИнформацияОПолученныхДокументах
+;
+
+метод ЗаполнитьИспользуемуюФункциональностьПриложения(ДанныеJson: ДанныеJson)
+    пер ФункциональныеОпции = ПриложениеНастройки.ПолучитьФункциональныеОпции()
+    ДанныеJson.personnelEdm = ФункциональныеОпции.ИспользуетсяКэдо
+;
+
+метод ЗаполнитьИспользуемуюФункциональностьПодборПерсонала(ДанныеJson: ДанныеJson_V2_0)
+    пер ФункциональныеОпции = ПодборПерсонала.ПолучитьФункциональныеОпции()
+    ДанныеJson.showcaseOfVacancies = ФункциональныеОпции.ВитринаВакансий
+    ДанныеJson.recruitment = ФункциональныеОпции.ИспользованиеПодсистемы
+;
+
+метод ЗаполнитьИнтеграцияС1СПерсонал(ДанныеJson: ДанныеJson_V2_0)
+    пер ФункциональныеОпции = ПриложениеНастройки.ПолучитьФункциональныеОпции()
+    ДанныеJson.HrIntegration = ФункциональныеОпции.ИнтеграцияС1СПерсонал
+;
+
+метод ЗаполнитьИспользоватьОтказПодписывать(ДанныеJson: ДанныеJson_V2_0)
+    пер ФункциональныеОпции = ПриложениеНастройки.ПолучитьФункциональныеОпции()
+    ДанныеJson.refusalToSign = ФункциональныеОпции.ИспользоватьОтказПодписывать
+;
+
+метод УстановитьИспользуемуюФункциональностьОбщегоНазначения(ДанныеJson: ДанныеJson)
+    пер ФункциональныеОпции = ОбщегоНазначения.ПолучитьФункциональныеОпции()
+    ФункциональныеОпции.ФайлДляВыводаНаПринтер = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.ФайлДляВыводаНаПринтер, ДанныеJson.fileForPrinterOutput)
+    ФункциональныеОпции.СканДокумента =  ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.СканДокумента, ДанныеJson.documentScan)
+    ФункциональныеОпции.ФайлСЭлектроннойПодписью = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.ФайлСЭлектроннойПодписью, ДанныеJson.fileWithElectronicSignature)
+    ФункциональныеОпции.ВБумажномВиде = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.ВБумажномВиде, ДанныеJson.paperForm)
+    ФункциональныеОпции.КопияНаПочту = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.КопияНаПочту, ДанныеJson.sendCopyToEMail)
+    ОбщегоНазначения.ЗаписатьФункциональныеОпции(ФункциональныеОпции)    
+;
+
+метод УстановитьИспользуемуюФункциональностьОбсуждений(ДанныеJson: ДанныеJson)
+    пер ФункциональныеОпции = Обсуждения.ПолучитьФункциональныеОпции()
+    ФункциональныеОпции.Обсуждения = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.Обсуждения, ДанныеJson.correspondence)
+    Обсуждения.ЗаписатьФункциональныеОпции(ФункциональныеОпции)  
+;
+
+метод УстановитьИспользуемуюФункциональностьЗарплаты(ДанныеJson: ДанныеJson)
+    пер ФункциональныеОпции = Зарплата.ПолучитьФункциональныеОпции()
+
+    ФункциональныеОпции.ИнформацияОЗарплате = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.ИнформацияОЗарплате, ДанныеJson.salaryInfo)
+    ФункциональныеОпции.ЗаявленияНаНалоговыеВычеты =  ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.ЗаявленияНаНалоговыеВычеты, ДанныеJson.taxDeductionApplication)
+    ФункциональныеОпции.ЗаявленияНаУдержаниеДсвВПфр = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.ЗаявленияНаУдержаниеДсвВПфр, ДанныеJson.voluntaryInsuranceContributions)
+    ФункциональныеОпции.СпособРасчетаУдержанияПроцентом = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.СпособРасчетаУдержанияПроцентом, ДанныеJson.calculationMethodPercentage)
+    ФункциональныеОпции.СпособРасчетаУдержанияСуммой = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.СпособРасчетаУдержанияСуммой, ДанныеJson.calculationMethodFixedAmount)
+    ФункциональныеОпции.СпособРасчетаУдержанияПроцентомНеБолееЗаданнойСуммы = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.СпособРасчетаУдержанияПроцентомНеБолееЗаданнойСуммы, ДанныеJson.calculationMethodPercentageUpToAmount) 
+    Зарплата.ЗаписатьФункциональныеОпции(ФункциональныеОпции)  
+;
+
+метод УстановитьИспользуемуюФункциональностьОтсутствий(ДанныеJson: ДанныеJson)
+    пер ФункциональныеОпции = Отсутствия.ПолучитьФункциональныеОпции()
+    
+    ФункциональныеОпции.ИнформацияОбОтсутствиях = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.ИнформацияОбОтсутствиях, ДанныеJson.absenceInfo)
+    ФункциональныеОпции.Опоздание = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.Опоздание, ДанныеJson.late) 
+    ФункциональныеОпции.Болезнь = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.Болезнь, ДанныеJson.illness) 
+    ФункциональныеОпции.УчебныйОтпуск = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.УчебныйОтпуск, ДанныеJson.studyLeave)
+    ФункциональныеОпции.ОтпускПоБеременностиИРодам = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.ОтпускПоБеременностиИРодам, ДанныеJson.maternityLeave)
+    ФункциональныеОпции.ОтпускПоУходуЗаРебенком = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.ОтпускПоУходуЗаРебенком, ДанныеJson.parentalLeave)
+    ФункциональныеОпции.Отгул = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.Отгул, ДанныеJson.timeOff)
+    ФункциональныеОпции.Командировка = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.Командировка, ДанныеJson.businessTrip)
+    ФункциональныеОпции.ЛичныеОбстоятельства = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.ЛичныеОбстоятельства, ДанныеJson.personalReason)
+    ФункциональныеОпции.УходЗаРебенкомИнвалидом =  ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.УходЗаРебенкомИнвалидом, ДанныеJson.invalidChildCare)
+    ФункциональныеОпции.ЗапросМестаРаботыВЗаявлениях = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.ЗапросМестаРаботыВЗаявлениях, ДанныеJson.positionRequestInApplication)
+    ФункциональныеОпции.ЗапросМестаРаботыВЗаявлениях = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.ЗапросМестаРаботыВЗаявлениях, ДанныеJson.positionRequestsInApplication)
+    Отсутствия.ЗаписатьФункциональныеОпции(ФункциональныеОпции)  
+;
+
+метод УстановитьИспользуемуюФункциональностьОтпусков(ДанныеJson: ДанныеJson)
+    пер ФункциональныеОпции = Отпуск.ПолучитьФункциональныеОпции()
+    ФункциональныеОпции.Отпуск = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.Отпуск, ДанныеJson.vacation)
+    ФункциональныеОпции.ОтпускЗаСвойСчет = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.ОтпускЗаСвойСчет, ДанныеJson.unpaidLeave)
+    ФункциональныеОпции.ИнформацияОбОтпусках = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.ИнформацияОбОтпусках, ДанныеJson.vacationInfo)
+    ФункциональныеОпции.ИнформацияОГрафикеОтпусков = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.ИнформацияОГрафикеОтпусков, ДанныеJson.vacationScheduleInfo)
+    ФункциональныеОпции.ЗаявленияНаКомпенсациюОтпуска = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.ЗаявленияНаКомпенсациюОтпуска, ДанныеJson.leaveEncashmentRequest)
+    Отпуск.ЗаписатьФункциональныеОпции(ФункциональныеОпции) 
+;
+
+метод УстановитьИспользуемуюФункциональностьОтпусков_V1_0(ДанныеJson: ДанныеJson_V1_0)
+    пер ФункциональныеОпции = Отпуск.ПолучитьФункциональныеОпции()
+    ФункциональныеОпции.Отпуск = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.Отпуск, ДанныеJson.vacation)
+    ФункциональныеОпции.ОтпускЗаСвойСчет = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.ОтпускЗаСвойСчет, ДанныеJson.unpaidLeave)
+    ФункциональныеОпции.ИнформацияОбОтпусках = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.ИнформацияОбОтпусках, ДанныеJson.vacationInfo)
+    ФункциональныеОпции.ИнформацияОГрафикеОтпусков = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.ИнформацияОГрафикеОтпусков, ДанныеJson.vacationScheduleInfo)
+    ФункциональныеОпции.ЗаявленияНаКомпенсациюОтпуска = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.ЗаявленияНаКомпенсациюОтпуска, ДанныеJson.leaveEncashmentRequest)
+    ФункциональныеОпции.ИспользоватьЕдиновременнуюВыплатуКОтпуску = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.ИспользоватьЕдиновременнуюВыплатуКОтпуску, ДанныеJson.oneТimeAdditionalVacationPayment)
+    ФункциональныеОпции.ИспользоватьМатериальнуюПомощьПриОтпуске = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.ИспользоватьМатериальнуюПомощьПриОтпуске, ДанныеJson.vacationMaterialAid)
+    Отпуск.ЗаписатьФункциональныеОпции(ФункциональныеОпции) 
+;
+
+метод УстановитьИспользуемуюФункциональностьОтпусков_V2_3(ДанныеJson: ДанныеJson_V2_3)
+    пер ФункциональныеОпции = Отпуск.ПолучитьФункциональныеОпции()
+    ФункциональныеОпции.Отпуск = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.Отпуск, ДанныеJson.vacation)
+    ФункциональныеОпции.ОтпускЗаСвойСчет = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.ОтпускЗаСвойСчет, ДанныеJson.unpaidLeave)
+    ФункциональныеОпции.ИнформацияОбОтпусках = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.ИнформацияОбОтпусках, ДанныеJson.vacationInfo)
+    ФункциональныеОпции.ИнформацияОГрафикеОтпусков = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.ИнформацияОГрафикеОтпусков, ДанныеJson.vacationScheduleInfo)
+    ФункциональныеОпции.ЗаявленияНаКомпенсациюОтпуска = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.ЗаявленияНаКомпенсациюОтпуска, ДанныеJson.leaveEncashmentRequest)
+    ФункциональныеОпции.ИспользоватьЕдиновременнуюВыплатуКОтпуску = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.ИспользоватьЕдиновременнуюВыплатуКОтпуску, ДанныеJson.oneТimeAdditionalVacationPayment)
+    ФункциональныеОпции.ИспользоватьМатериальнуюПомощьПриОтпуске = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.ИспользоватьМатериальнуюПомощьПриОтпуске, ДанныеJson.vacationMaterialAid)
+    ФункциональныеОпции.ИнформацияОбОстаткахОтпусков = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.ИнформацияОбОстаткахОтпусков, ДанныеJson.vacationDaysRemains)
+    Отпуск.ЗаписатьФункциональныеОпции(ФункциональныеОпции) 
+;
+
+метод УстановитьИспользуемуюФункциональностьСправок(ДанныеJson: ДанныеJson|ДанныеJson_V1_0, ФорматОбмена: Версия? = Неопределено)
+    пер ФункциональныеОпции = Справки.ПолучитьФункциональныеОпции()
+    если ФорматОбмена == Неопределено
+        знч ПриведенныеДанные = ДанныеJson как ДанныеJson
+        ФункциональныеОпции.Справка2НДФЛ = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.Справка2НДФЛ, ПриведенныеДанные.form2NDFLRequest)
+        ФункциональныеОпции.СправкаСМестаРаботы = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.СправкаСМестаРаботы, ПриведенныеДанные.certificateFromEmployerRequest)
+        ФункциональныеОпции.ИнформацияОСправках = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.ИнформацияОСправках, ПриведенныеДанные.certificatesInfo)
+        Справки.ЗаписатьФункциональныеОпции(ФункциональныеОпции) 
+    иначе если ФорматОбмена >= Версия{1.0}
+        знч ПриведенныеДанные = ДанныеJson как ДанныеJson_V1_0
+        ФункциональныеОпции.Справка2НДФЛ = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.Справка2НДФЛ, ПриведенныеДанные.form2NDFLRequest)
+        ФункциональныеОпции.СправкаСМестаРаботы = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.СправкаСМестаРаботы, ПриведенныеДанные.certificateFromEmployerRequest)
+        ФункциональныеОпции.СправкаПоОстаткамОтпуска = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.СправкаПоОстаткамОтпуска, ПриведенныеДанные.certificateAboutVacationBalanceRequest)
+        ФункциональныеОпции.ИнформацияОСправках = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.ИнформацияОСправках, ПриведенныеДанные.certificatesInfo)
+        Справки.ЗаписатьФункциональныеОпции(ФункциональныеОпции)  
+    ;
+;
+
+метод УстановитьИспользуемуюФункциональностьФизлиц(ДанныеJson: ДанныеJson)
+    пер ФункциональныеОпции = ВладельцыКабинетов.ПолучитьФункциональныеОпции()
+    ФункциональныеОпции.ЗапросНаИзменениеЛичныхДанных = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.ЗапросНаИзменениеЛичныхДанных, ДанныеJson.personalInformationChangeRequest)
+    ФункциональныеОпции.РасширенныйЗапросНаИзменениеЛичныхДанных = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.РасширенныйЗапросНаИзменениеЛичныхДанных, ДанныеJson.extendedInformationChangeRequest)
+    ФункциональныеОпции.ВозможностьИзменятьФото = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.ВозможностьИзменятьФото, ДанныеJson.photoChangeAvaliable)
+    если ДанныеJson.personnelEdm != Неопределено
+        ФункциональныеОпции.ПоказыватьФлагКэдо = Ложь
+        ЗаписатьИспользованиеКэдо(ДанныеJson.personnelEdm)
+    ;
+    ФункциональныеОпции.ПолучениеСогласияКэдоНаБумаге = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.ПолучениеСогласияКэдоНаБумаге, ДанныеJson.joinToPersonnelEdmPaper)
+    ФункциональныеОпции.ПолучениеСогласияКэдоУнэп = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.ПолучениеСогласияКэдоУнэп, ДанныеJson.joinToPersonnelEdmElectronicSignature)
+    ФункциональныеОпции.ФизическоеЛицоЛичнаяКонтакатнаяИнформация = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.ФизическоеЛицоЛичнаяКонтакатнаяИнформация, ДанныеJson.personalContactInfo)
+    ФункциональныеОпции.ФизическоеЛицоАдреса = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.ФизическоеЛицоАдреса, ДанныеJson.employeeAddress)
+    ВладельцыКабинетов.ЗаписатьФункциональныеОпции(ФункциональныеОпции)   
+;
+
+метод УстановитьИспользуемуюФункциональностьПриложения(ДанныеJson: ДанныеJson)
+    пер ФункциональныеОпции = ПриложениеНастройки.ПолучитьФункциональныеОпции()
+    ФункциональныеОпции.ИспользуетсяКэдо = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.ИспользуетсяКэдо, ДанныеJson.personnelEdm)
+    ПриложениеНастройки.ЗаписатьФункциональныеОпции(ФункциональныеОпции)
+;
+
+метод ЗаписатьИспользованиеКэдо(Значение: Булево?)
+    пер НастройкиЭП = Криптография.НастройкиЭлектронныхПодписей()
+    пер ТекущееЗначениеИспользованиеКэдо = НастройкиЭП.ИспользованиеКЭДО
+    НастройкиЭП.ИспользованиеКЭДО = Значение
+    Криптография.СохранитьНастройкиЭлектронныхПодписей(НастройкиЭП)
+    
+    если (ТекущееЗначениеИспользованиеКэдо == Ложь и Значение == Истина) 
+        исп ПривилегированныйРежим: КонтекстДоступа = КонтекстДоступа.Привилегированный()
+        знч НастройкиКабинетов: ЛичныеКабинетыПользователей.НастройкиЛичныхКабинетов = ЛичныеКабинетыПользователей.ТекущиеНастройкиСозданияУчетныхЗаписей()
+        РаботаСПодписями.СоздатьЦифровойСертификатУдостоверяющегоЦентра(НастройкиКабинетов.АдресСервиса)
+        РаботаСПодписями.ОбновитьИнфомрациюКорневогоСертификата()
+        ПривилегированныйРежим.Закрыть()
+    ;
+;
+
+метод УстановитьИспользуемуюФункциональностьКомпания(ДанныеJson: ДанныеJson)
+    пер ФункциональныеОпции = Компания.ПолучитьФункциональныеОпции()
+    ФункциональныеОпции.ИнформацияОКомпании = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.ИнформацияОКомпании, ДанныеJson.companyInfo)
+    ФункциональныеОпции.ИспользоватьРабочиеГруппы = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.ИспользоватьРабочиеГруппы, ДанныеJson.workgroups) 
+    ФункциональныеОпции.РасширенныеРолиСогласующих = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.РасширенныеРолиСогласующих, ДанныеJson.extendedApprovalRoles)
+    Компания.ЗаписатьФункциональныеОпции(ФункциональныеОпции)
+;
+
+метод УстановитьИспользуемуюФункциональностьДокументы(ДанныеJson: ДанныеJson)
+    пер ФункциональныеОпции = ПолученныеДокументы.ПолучитьФункциональныеОпции()
+    ФункциональныеОпции.ИнформацияОПолученныхДокументах = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.ИнформацияОПолученныхДокументах, ДанныеJson.documentsToBeSignedInfo)
+    ПолученныеДокументы.ЗаписатьФункциональныеОпции(ФункциональныеОпции)
+;
+
+метод УстановитьИспользуемуюФункциональностьПодборПерсонала(ДанныеJson: ДанныеJson_V2_0)
+    пер ФункциональныеОпции = ПодборПерсонала.ПолучитьФункциональныеОпции()
+    ФункциональныеОпции.ВитринаВакансий = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.ВитринаВакансий, ДанныеJson.showcaseOfVacancies)
+    ФункциональныеОпции.ИспользованиеПодсистемы = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.ИспользованиеПодсистемы, ДанныеJson.recruitment)
+    ПодборПерсонала.ЗаписатьФункциональныеОпции(ФункциональныеОпции)        
+;
+
+метод УстановитьИспользуемуюФункциональностьАдаптации(ДанныеJson: ДанныеJson_V2_0)
+    пер ФункциональныеОпции = АдаптацияПерсонала.ПолучитьФункциональныеОпции()
+    ФункциональныеОпции.ИспользованиеПодсистемы = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.ИспользованиеПодсистемы, ДанныеJson.staffAdaptation)
+    АдаптацияПерсонала.ЗаписатьФункциональныеОпции(ФункциональныеОпции)
+;
+
+метод УстановитьИспользуемуюФункциональностьАнкетирования(ДанныеJson: ДанныеJson_V2_0)
+    пер ФункциональныеОпции = Анкетирование.ПолучитьФункциональныеОпции()
+    ФункциональныеОпции.ИспользованиеПодсистемы = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.ИспользованиеПодсистемы, ДанныеJson.surveys)
+    Анкетирование.ЗаписатьФункциональныеОпции(ФункциональныеОпции)
+;
+
+метод УстановитьИспользуемуюФункциональностьТестирования(ДанныеJson: ДанныеJson_V2_0)
+    пер ФункциональныеОпции = Тестирование.ПолучитьФункциональныеОпции()
+    ФункциональныеОпции.ИспользованиеПодсистемы = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.ИспользованиеПодсистемы, ДанныеJson.testing)
+    Тестирование.ЗаписатьФункциональныеОпции(ФункциональныеОпции)
+;
+
+метод УстановитьИспользуемуюФункциональностьОценки(ДанныеJson: ДанныеJson_V2_0)
+    пер ФункциональныеОпции = ОценкаПерсонала.ПолучитьФункциональныеОпции()
+    ФункциональныеОпции.ИспользованиеПодсистемы = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.ИспользованиеПодсистемы, ДанныеJson.assessment)
+    ОценкаПерсонала.ЗаписатьФункциональныеОпции(ФункциональныеОпции)
+;
+
+метод УстановитьИспользуемуюФункциональностьСбораГрафиковОтпусков(ДанныеJson: ДанныеJson_V2_0)
+    пер ФункциональныеОпции = ГрафикОтпусков::ГрафикОтпусков.ПолучитьФункциональныеОпции()
+    ФункциональныеОпции.ИспользованиеПодсистемы = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.ИспользованиеПодсистемы, ДанныеJson.vacationSchedulesCollecting)
+    ГрафикОтпусков::ГрафикОтпусков.ЗаписатьФункциональныеОпции(ФункциональныеОпции)
+;
+
+метод УстановитьИспользование1СПерсонал(ДанныеJson: ДанныеJson_V2_0)
+    пер ФункциональныеОпции = ПриложениеНастройки.ПолучитьФункциональныеОпции()
+    ФункциональныеОпции.ИнтеграцияС1СПерсонал = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.ИнтеграцияС1СПерсонал, ДанныеJson.HrIntegration)
+    ПриложениеНастройки.ЗаписатьФункциональныеОпции(ФункциональныеОпции)
+;
+
+метод УстановитьИспользоватьОтказПодписывать(ДанныеJson: ДанныеJson_V2_0)
+    пер ФункциональныеОпции = ПриложениеНастройки.ПолучитьФункциональныеОпции()
+    ФункциональныеОпции.ИспользоватьОтказПодписывать = ЗначениеФункциональностиПослеПроверки(ФункциональныеОпции.ИспользоватьОтказПодписывать, ДанныеJson.refusalToSign)
+    ПриложениеНастройки.ЗаписатьФункциональныеОпции(ФункциональныеОпции)
+;
+
+метод ЗначениеФункциональностиПослеПроверки(ТекущееЗначение: Булево, ЗагруженноеЗначение: Булево?): Булево?
+    если ЗагруженноеЗначение == Неопределено
+        возврат ТекущееЗначение
+    иначе
+        возврат ЗагруженноеЗначение
+    ;    
+;
